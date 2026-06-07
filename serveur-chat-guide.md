@@ -170,9 +170,7 @@ messages (id, conversation_id, sender_id, content, created_at, read_at)
 
 - [ ] Configuration d'un reverse proxy **Nginx** (HTTPS, WebSocket upgrade)
 - [ ] Obtention d'un certificat SSL/TLS avec **Let's Encrypt** (Certbot)
-- [ ] **Dockerisation** du projet (Node.js, PostgreSQL, Redis)
 - [ ] Gestion multi-instances avec **Redis Pub/Sub** pour synchroniser les messages entre serveurs
-- [ ] Mise en place d'un fichier `docker-compose.yml` pour l'environnement complet
 
 ### Configuration Nginx minimale (WebSocket)
 

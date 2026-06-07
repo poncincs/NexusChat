@@ -8,7 +8,7 @@
 
 **NexusChat** est un projet personnel de développement d'un serveur de chat temps réel, conçu pour approfondir les notions de **systèmes réseaux** et de **sécurité applicative**. Il permet à plusieurs utilisateurs de communiquer en temps réel, à la manière d'une application de messagerie moderne comme Messenger.
 
-Le projet couvre l'ensemble de la stack : du protocole WebSocket au frontend, en passant par l'authentification sécurisée et le déploiement conteneurisé.
+Le projet couvre l'ensemble de la stack : du protocole WebSocket au frontend, en passant par l'authentification sécurisée.
 
 ---
 
@@ -35,7 +35,6 @@ Le projet couvre l'ensemble de la stack : du protocole WebSocket au frontend, en
 | **Cache / Sessions** | Redis |
 | **Authentification** | JWT |
 | **Reverse proxy** | Nginx |
-| **Conteneurisation** | Docker + Docker Compose |
 
 ---
 
@@ -53,7 +52,7 @@ NexusChat/
 │   ├── index.html
 │   ├── app.js
 │   └── style.css
-├── docker-compose.yml
+├── deploy.sh
 ├── nginx.conf
 └── README.md
 ```
@@ -65,7 +64,6 @@ NexusChat/
 ### Prérequis
 
 - [Node.js](https://nodejs.org/) v18+
-- [Docker](https://www.docker.com/) & Docker Compose
 - [Git](https://git-scm.com/)
 
 ### Lancer le projet
@@ -80,9 +78,6 @@ npm install
 
 # Copier et configurer les variables d'environnement
 cp .env.example .env
-
-# Lancer les services (PostgreSQL, Redis, serveur)
-docker-compose up -d
 
 # Démarrer le serveur en mode développement
 npm run dev
@@ -115,7 +110,6 @@ NexusChat implémente les bonnes pratiques de sécurité suivantes :
 - [ ] Historique des messages
 - [ ] Statut de présence
 - [ ] Chiffrement TLS
-- [ ] Dockerisation complète
 - [ ] Déploiement sur GitLab auto-hébergé (Proxmox)
 
 ---
